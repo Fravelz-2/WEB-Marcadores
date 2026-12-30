@@ -10,7 +10,7 @@
 
 <p align="center">Marcadores en carpetas, con modo demo y Supabase.</p>
 
-App pública para ordenar enlaces. Sin `.env.local` arranca en memoria. El sitio publicado está en [web-marcadores.vercel.app](https://web-marcadores.vercel.app).
+App pública para ordenar enlaces. Sin `.env.local` arranca en memoria. El sitio publicado está en [web-marcadores-woad.vercel.app](https://web-marcadores-woad.vercel.app).
 
 <p align="center">
   <a href="https://github.com/FraVelz/WEB-Marcadores/actions/workflows/ci.yml"><img src="https://github.com/FraVelz/WEB-Marcadores/actions/workflows/ci.yml/badge.svg" alt="Estado de CI"></a>

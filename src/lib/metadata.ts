@@ -17,7 +17,7 @@ export function resolveSiteUrl(headersList: HeaderLike): string {
   const envUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "")
   if (envUrl) return envUrl
 
-  return "https://web-marcadores.vercel.app"
+  return "https://web-marcadores-woad.vercel.app"
 }
 
 export function isMetadataCrawler(userAgent: string | null): boolean {

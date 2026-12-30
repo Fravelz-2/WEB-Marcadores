@@ -1,4 +1,4 @@
-const DEFAULT_SITE_URL = "https://web-marcadores.vercel.app"
+const DEFAULT_SITE_URL = "https://web-marcadores-woad.vercel.app"
 
 /** URL base para redirects de confirmación de email (cliente). */
 export function getAuthRedirectUrl(): string {

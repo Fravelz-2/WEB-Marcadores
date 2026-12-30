@@ -95,4 +95,4 @@ jobs:
         continue-on-error: true
         run: pnpm run react:doctor
         env:
-          NEXT_PUBLIC_SITE_URL: https://web-marcadores.vercel.app
+          NEXT_PUBLIC_SITE_URL: https://web-marcadores-woad.vercel.app

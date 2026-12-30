@@ -3,7 +3,7 @@
 #
 # Secrets (repo → Settings → Secrets):
 #   CRON_SECRET  — same value as production CRON_SECRET
-#   SITE_URL     — e.g. https://web-marcadores.vercel.app (no trailing slash)
+#   SITE_URL     — e.g. https://web-marcadores-woad.vercel.app (no trailing slash)
 
 name: Purge trash
 

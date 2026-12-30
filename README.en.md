@@ -10,7 +10,7 @@
 
 <p align="center">Bookmarks in folders, with demo mode and Supabase.</p>
 
-Public app for organizing links. Without `.env.local` it runs in memory. The published site is [web-marcadores.vercel.app](https://web-marcadores.vercel.app).
+Public app for organizing links. Without `.env.local` it runs in memory. The published site is [web-marcadores-woad.vercel.app](https://web-marcadores-woad.vercel.app).
 
 <p align="center">
   <a href="https://github.com/FraVelz/WEB-Marcadores/actions/workflows/ci.yml"><img src="https://github.com/FraVelz/WEB-Marcadores/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>

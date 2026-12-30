@@ -28,7 +28,7 @@ const TOKEN_PLACEHOLDER = "wm_TU_CLAVE"
 
 function mcpServerUrl(): string {
   if (typeof window === "undefined") {
-    return "https://web-marcadores.vercel.app/api/mcp"
+    return "https://web-marcadores-woad.vercel.app/api/mcp"
   }
   const published = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "").trim()
   const origin = published || window.location.origin
